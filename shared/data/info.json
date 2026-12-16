@@ -1,0 +1,185 @@
+{
+  "longitude": 74.3186272,
+  "input_id": "cf1f7f3e-a24b-4623-aef3-68692bc90a8a",
+  "link": "https://www.google.com/maps/place/Best+lawyer/data=!4m7!3m6!1s0x39191bc2eb87e6a7:0xc180eec9bd112aa!8m2!3d31.5617681!4d74.3186272!16s%2Fg%2F11zzzfkdy1!19sChIJp-aH68IbGTkRqhLRm-wOGAw?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "871462937285431978",
+  "title": "Best lawyer",
+  "categories": [
+    "Law firm"
+  ],
+  "category": "Law firm",
+  "address": "Regal chowk, Mall Rd, Mozang Chungi, Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "9 AM–8 PM"
+    ],
+    "Monday": [
+      "9 AM–8 PM"
+    ],
+    "Saturday": [
+      "9 AM–8 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "9 AM–8 PM"
+    ],
+    "Tuesday": [
+      "9 AM–8 PM"
+    ],
+    "Wednesday": [
+      "9 AM–8 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 323 6686136",
+  "plus_code": "H869+PF Lahore, Pakistan",
+  "review_count": 5,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 5
+  },
+  "latitude": 31.5617681,
+  "longtitude": 74.3186272,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe3rd_lrLL6tp8_H2Bgc23rB6YTRLkGWvbX19BbRuL59OR8EoSi9CTduUv_eCyxTL44Go2HoWA6SAq133ozHzB_eOxc4KcFENCrTyAaraexrUhvIqeMIIijIzIwAvhJLH7gFfUBiPtqm6U=w408-h245-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x39191bc2eb87e6a7:0xc180eec9bd112aa",
+  "street_view_url": "",
+  "place_id": "ChIJp-aH68IbGTkRqhLRm-wOGAw",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "115812957141373893156",
+    "name": "Best lawyer (Owner)",
+    "link": "https://www.google.com/maps/contrib/115812957141373893156"
+  },
+  "complete_address": {
+    "borough": "Mozang Chungi",
+    "street": "Regal chowk, Mall Rd",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Syed Zia Shah",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWg3QZ1B6z9ma3bGjq_acJ-Yqn2GzLhF1O8BixAZIlRapKLLhr87A=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Professional lawyer. Handled my case very professionally and I'm fully satisfied with his work. Keep it up.",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2prdFVrdHdSbEF3TTNablEwWmZRVXB0Yms4elRtYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/100439701318403602827/reviews?hl=en-US",
+      "posted_at_unix_micros": 1792758888703944,
+      "updated_at_unix_micros": 1792758888703944,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Professional lawyer. Handled my case very professionally and I'm fully satisfied with his work. Keep it up.",
+      "text_translated": "",
+      "published_at": "2026-10-23T12:34:48.703944Z"
+    },
+    {
+      "Name": "Burhan Shah",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocI9iEvWhlARm9t5tK25bnnWNHOwXm5RZt3pos7VvuNCnkuizA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Brilliant lawyer and a dedicated person az well as a good human being",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2xWM2RXUXdUMUJEYUhjeFIwNWhOMlV6YlRadFpGRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/116284236273849279164/reviews?hl=en-US",
+      "posted_at_unix_micros": 1792759279959011,
+      "updated_at_unix_micros": 1792759279959011,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Brilliant lawyer and a dedicated person az well as a good human being",
+      "text_translated": "",
+      "published_at": "2026-10-23T12:41:19.959011Z"
+    },
+    {
+      "Name": "Mian Usama 555",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjWsFQQyMD2-mUJEpXkfCRKx0Sc9n93RjmvMA-mj9fZGA9a02gs7=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Best lawyer In Lahore Pakistan CH Mohsin Murtaza Cheema Saab",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tscFZESTRVSG8zU25wM1MyWTBURjg1YVROd1YzYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/115523810165258043843/reviews?hl=en-US",
+      "posted_at_unix_micros": 1792758584004764,
+      "updated_at_unix_micros": 1792758584004764,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Best lawyer In Lahore Pakistan CH Mohsin Murtaza Cheema Saab",
+      "text_translated": "",
+      "published_at": "2026-10-23T12:29:44.004764Z"
+    },
+    {
+      "Name": "Abubakar Major",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJmxk_xhy8BCeyRRf_baOM5ihI6qcrFW52PWPjSaDUEgNjLtg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Highly recommend Mohsin Murtaza Cheema advocate",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT2tZd2QyMVNTbWsxTTJkb1JHcHBjRW96VGtGUGQyYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/114477060737167503935/reviews?hl=en-US",
+      "posted_at_unix_micros": 1792759237862263,
+      "updated_at_unix_micros": 1792759237862263,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Highly recommend Mohsin Murtaza Cheema advocate",
+      "text_translated": "",
+      "published_at": "2026-10-23T12:40:37.862263Z"
+    },
+    {
+      "Name": "shahid warraich",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjX8PbnHaK31m3lFdP18o5OVU37KCqZL8E77iETH94a_juH6mvs5CA=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Best lawyers in world",
+      "Images": null,
+      "When": "a month ago",
+      "review_id": "Ci9DQUlRQUNvZENodHljRjlvT21WTFNIbDBUazFVYlhkVmJHdHlNUzFIV1cxNFJHYxAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/116909781588071815926/reviews?hl=en-US",
+      "posted_at_unix_micros": 1792758995682924,
+      "updated_at_unix_micros": 1792758995682924,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Best lawyers in world",
+      "text_translated": "",
+      "published_at": "2026-10-23T12:36:35.682924Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
